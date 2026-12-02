@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Adaeze Couture</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #faf7f2;
+      color: #222;
+    }
+    header {
+      background-color: #3b1f2b;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header h1 { margin: 0 0 10px; font-size: 32px; }
+    header p { margin: 0 0 20px; }
+    section {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 30px 20px;
+    }
+    h2 { color: #3b1f2b; text-align: center; }
+    .row { display: flex; gap: 15px; }
+    .card {
+      flex: 1;
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid #e5dccf;
+    }
+    .gallery .photo {
+      flex: 1;
+      height: 140px;
+      background-color: #d9c7b8;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6b5a4d;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #c9a227;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      background-color: #3b1f2b;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+    @media (max-width: 500px) {
+      .row { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Adaeze Couture</h1>
+    <p>Custom outfits, made to fit you perfectly.</p>
+    <a class="btn" href="https://wa.me/2348112948433">Order on WhatsApp</a>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p>We design and sew native and corporate outfits for weddings, events, and everyday wear. Every piece is made to your size, with quality fabric and neat finishing.</p>
+  </section>
+
+  <section>
+    <h2>Our Services</h2>
+    <div class="row">
+      <div class="card">
+        <h3>Native Wear</h3>
+        <p>From ₦15,000</p>
+      </div>
+      <div class="card">
+        <h3>Corporate Wear</h3>
+        <p>From ₦20,000</p>
+      </div>
+      <div class="card">
+        <h3>Wedding Outfits</h3>
+        <p>From ₦50,000</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <h2>Our Work</h2>
+    <div class="row">
+      <div class="photo">Photo 1</div>
+      <div class="photo">Photo 2</div>
+      <div class="photo">Photo 3</div>
+    </div>
+  </section>
+
+  <section style="text-align:center;">
+    <h2>Contact Us</h2>
+    <p>Send us your style idea and we will reply quickly.</p>
+    <a class="btn" href="https://wa.me/2348112948433">Chat on WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Adaeze Couture. Website by Vietrice.</p>
+  </footer>
+
+</body>
+</html>
