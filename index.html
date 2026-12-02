@@ -18,7 +18,7 @@
  ul, ol {
   background-color: white;
   padding:30px;
-  border: 2px solid orange;
+  border: 2px solid navy;
   border-radius: 10px;
   margin-bottom: 20px;
 }
@@ -62,16 +62,8 @@ img {
 <body>
 <h1>AKHATOR VIETRICE</h1>
 <p>Aspiring web developer</p>
-<ul>
-  <li>Food</li>
-  <li>Fashion</li>
-  <li>Money</li>
-  </ul>
-  <a href="https://www.jumia.com.ng">my favourite shopping site</a>
-  
   <h2>About me</h2>
-  <p>Just chill</p>
-  <p>Don't stress</p>
+  <p>I'm a beginner web developer who builds simple, mobile-friendly websites for small businesses.</p>
   <p>Goals for learning coding</p>
   <ul>
  <li>Become the best version of myself</li></ul>
@@ -91,10 +83,19 @@ img {
 </div>
 <h2>Contact</h2>
 <p>Want to work with me? Send me a message:</p>
-<a class="btn"
-href="mailto:akhatorvietrice@gmail.com">Email me</a>
+<a class="btn" href="mailto:akhatorvietrice@gmail.com">Email me</a>
 <a class="btn" href="https://wa.me/2348112948433">Chat on WhatsApp</a>
 <p>Email: akhatorvietrice@gmail.com</p>
-<a class="btn" href="https://wa.me/2348112948433">Chat on WhatsApp</a>
+<p id="message"></p>
+
+<script>
+  let button = document.getElementById("btn");
+  button.addEventListener("click", function () {
+    document.getElementById("message").textContent = "Hello, I build websites!";
+  });
+</script>
 </body>
 </html>
+</script>
+</body>
+ </html>
