@@ -1,101 +1,61 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
- <title>My First Webpage</title>
- <meta name="viewport" content="width=device-width, initial-scale=1">
- <style>
- body {
- background-color: #f4f4f4;
- font-family: Arial, Sans-Serif;
- margin: 20px auto;
- max-width: 600px;
- padding: 0 20px;
- }
- h1 {
- color: navy;
- text-align: center;
- }
- ul, ol {
-  background-color: white;
-  padding:30px;
-  border: 2px solid navy;
-  border-radius: 10px;
-  margin-bottom: 20px;
-}
-
-p {
-  margin-bottom: 15px;
-}
-.row {
-  display: flex;
-  gap: 25px;
-  justify-content: space-between;
-}
-.box {
-  background-color:white;
-  border: 2px solid navy;
-  border-radius: 10px;
-  padding: 15px;
-  flex: 1;
-  text-align: center;
-}
-@media (max-width: 500px) {
-  .row {
-    flex-direction: column;
-  }
-}
-img {
-  border-radius: 10px;
-  max-width: 100%;
-  height: auto;
-}
-.btn {
-  display: inline-block;
-  background-color: navy;
-  color: white;
-  padding: 10px 20px;
-  border-radius: 8px;
-  text-decoration: none;
-}
-       </style>
+<meta charset="UTF-8">
+<title>Wolfe International | Natural. Bold. Daring.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>AKHATOR VIETRICE</h1>
-<p>Aspiring web developer</p>
-  <h2>About me</h2>
-  <p>I'm a beginner web developer who builds simple, mobile-friendly websites for small businesses.</p>
-  <p>Goals for learning coding</p>
+<header><div class="nav">
+  <a href="index.html"><img src="logo.png" alt="Wolfe International"></a>
   <ul>
- <li>Become the best version of myself</li></ul>
-<p>STEPS TO TAKE NEXT WEEK</p>
-    <ol>
-<li>learn html and two others</li>
-<li>build a real page</li>
-<li>Finish CSS</li>
-    </ol>
-  <img src="me.jpg" alt="My photo" width="200">
-<h2>My Skills</h2>
-<div class="row">
-  <div class="box">HTML</div>
-  <div class="box">CSS</div>
-  <div class="box">Flexbox</div>
-  <div class="box">JavaScript(learning)</div>
-</div>
-<h2>Contact</h2>
-<p>Want to work with me? Send me a message:</p>
-<a class="btn" href="mailto:akhatorvietrice@gmail.com">Email me</a>
-<a class="btn" href="https://wa.me/2348112948433">Chat on WhatsApp</a>
-<p>Email: akhatorvietrice@gmail.com</p>
-<p id="message"></p>
+    <li><a class="on" href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</div></header>
 
-<script>
-  let button = document.getElementById("btn");
-  button.addEventListener("click", function () {
-    document.getElementById("message").textContent = "Hello, I build websites!";
-  });
-</script>
+<div class="hero">
+  <h1>Natural. Bold. Daring.</h1>
+  <p>Fresh food, quality drinks, and hair and skin care products from one trusted Nigerian company.</p>
+  <a class="btn light" href="https://wa.me/2348112948433">Order on WhatsApp</a>
+</div>
+
+<section>
+  <h2 class="center">What We Offer</h2>
+  <div class="grid">
+    <div class="card"><h3>Food and Groceries</h3>
+      <ul><li>Fresh fruits</li><li>Flour (different types)</li><li>Seasoning cubes</li><li>Ginger and turmeric powder</li><li>Palm, groundnut and coconut oil</li></ul></div>
+    <div class="card"><h3>Drinks</h3>
+      <ul><li>Fruit drinks</li><li>Table water</li><li>Herbal teas</li><li>Wines</li></ul></div>
+    <div class="card"><h3>Hair Care</h3>
+      <ul><li>Hair spray</li><li>Hair oil</li><li>Hair cream</li><li>Hair wash</li></ul></div>
+    <div class="card"><h3>Skin and Body</h3>
+      <ul><li>Perfumes</li><li>Face mask</li><li>Lip balm</li><li>Bathing soap</li></ul></div>
+  </div>
+  <p class="center"><a class="btn" href="products.html">See all products</a></p>
+</section>
+
+<section>
+  <h2 class="center">Why Choose Us</h2>
+  <div class="grid">
+    <div class="card"><h3>Natural</h3><p>We use natural ingredients wherever we can.</p></div>
+    <div class="card"><h3>Bold</h3><p>Strong quality and products that stand out.</p></div>
+    <div class="card"><h3>Daring</h3><p>We keep trying new things to serve you better.</p></div>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>Ready to place an order?</h2>
+  <p>Message us and we will reply quickly.</p>
+  <a class="btn light" href="https://wa.me/2348112948433">Chat on WhatsApp</a>
+</div>
+
+<footer>
+  <p>© 2026 Wolfe International. All rights reserved.</p>
+  <p><a href="https://www.tiktok.com/@wolfeinternational">TikTok</a> · <a href="https://wa.me/2348112948433">WhatsApp</a></p>
+</footer>
 </body>
 </html>
-</script>
-</body>
- </html>

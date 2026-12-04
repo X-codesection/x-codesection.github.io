@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Products | Wolfe International</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="nav">
+  <a href="index.html"><img src="logo.png" alt="Wolfe International"></a>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a class="on" href="products.html">Products</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</div></header>
+
+<div class="hero">
+  <h1>Our Products</h1>
+  <p>Tap a category to filter. Tap Order to message us on WhatsApp.</p>
+</div>
+
+<section>
+  <div class="filters" id="filters">
+    <button class="on" data-cat="all">All</button>
+    <button data-cat="Food">Food</button>
+    <button data-cat="Drinks">Drinks</button>
+    <button data-cat="Hair">Hair Care</button>
+    <button data-cat="Skin">Skin and Body</button>
+  </div>
+  <div class="grid" id="list"></div>
+</section>
+
+<footer>
+  <p>© 2026 Wolfe International. All rights reserved.</p>
+  <p><a href="https://www.tiktok.com/@wolfeinternational">TikTok</a> · <a href="https://wa.me/2348000000000">WhatsApp</a></p>
+</footer>
+
+<script>
+const products = [
+  ["Food", "Fresh Fruits (basket)", 8000],
+  ["Food", "Wheat Flour 2kg", 3500],
+  ["Food", "Yam Flour 2kg", 3800],
+  ["Food", "Cassava Flour 2kg", 3000],
+  ["Food", "Seasoning Cubes (50 pack)", 1500],
+  ["Food", "Ginger Powder 100g", 1800],
+  ["Food", "Turmeric Powder 100g", 1800],
+  ["Food", "Palm Oil 1L", 3200],
+  ["Food", "Groundnut Oil 1L", 4000],
+  ["Food", "Coconut Oil 500ml", 4500],
+  ["Drinks", "Fruit Drink 1L", 1500],
+  ["Drinks", "Table Water (carton)", 3000],
+  ["Drinks", "Herbal Tea (20 bags)", 2500],
+  ["Drinks", "Red Wine 750ml", 7500],
+  ["Drinks", "White Wine 750ml", 7500],
+  ["Hair", "Hair Spray 250ml", 2500],
+  ["Hair", "Hair Oil 150ml", 2200],
+  ["Hair", "Hair Cream 250g", 2800],
+  ["Hair", "Hair Wash 400ml", 3000],
+  ["Skin", "Perfume 100ml", 6500],
+  ["Skin", "Face Mask 100g", 3500],
+  ["Skin", "Lip Balm", 1000],
+  ["Skin", "Bathing Soap (bar)", 800]
+];
+
+const list = document.getElementById("list");
+
+function show(cat) {
+  list.innerHTML = "";
+  products.forEach(function (p) {
+    if (cat !== "all" && p[0] !== cat) return;
+    const card = document.createElement("div");
+    card.className = "card";
+    const msg = encodeURIComponent("Hello, I want to order: " + p[1]);
+    card.innerHTML = "<h3></h3><p class='price'>₦" + p[2].toLocaleString("en-NG") +
+      "</p><p><a class='btn' href='https://wa.me/2348000000000?text=" + msg + "'>Order</a></p>";
+    card.querySelector("h3").textContent = p[1];
+    list.appendChild(card);
+  });
+}
+
+document.querySelectorAll("#filters button").forEach(function (b) {
+  b.onclick = function () {
+    document.querySelectorAll("#filters button").forEach(function (x) { x.classList.remove("on"); });
+    b.classList.add("on");
+    show(b.dataset.cat);
+  };
+});
+
+show("all");
+</script>
+</body>
+</html>

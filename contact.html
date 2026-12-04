@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact | Wolfe International</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="nav">
+  <a href="index.html"><img src="logo.png" alt="Wolfe International"></a>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a class="on" href="contact.html">Contact</a></li>
+  </ul>
+</div></header>
+
+<div class="hero">
+  <h1>Contact Us</h1>
+  <p>Questions or orders? Reach us any way you like.</p>
+  <a class="btn light" href="https://wa.me/2348112948433">Chat on WhatsApp</a>
+</div>
+
+<section>
+  <div class="grid">
+    <div class="card"><h3>Visit Us</h3><p>12 Market Road, Ikeja, Lagos, Nigeria</p></div>
+    <div class="card"><h3>Call Us</h3><p>+234 811 294 8433</p></div>
+    <div class="card"><h3>Email</h3><p>info@wolfeinternational.com.ng</p></div>
+    <div class="card"><h3>Opening Hours</h3><p>Monday to Saturday, 8am to 6pm</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Send us a message</h2>
+  <form id="f">
+    <input id="cname" type="text" placeholder="Your name" required>
+    <textarea id="cmsg" rows="5" placeholder="Your message or order" required></textarea>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Wolfe International. All rights reserved.</p>
+  <p><a href="https://www.tiktok.com/@wolfeinternational">TikTok</a> · <a href="https://wa.me/2348112948433">WhatsApp</a></p>
+</footer>
+
+<script>
+document.getElementById("f").addEventListener("submit", function (e) {
+  e.preventDefault();
+  const text = "Hello, I'm " + document.getElementById("cname").value + ". " + document.getElementById("cmsg").value;
+  window.open("https://wa.me/2348000000000?text=" + encodeURIComponent(text), "_blank");
+});
+</script>
+</body>
+</html>
